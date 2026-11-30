@@ -3,7 +3,6 @@ using Persistencia.Conexion;
 using Persistencia.Interfaces;
 using MySqlConnector;
 using Dapper;
-using System.Data.Common;
 namespace Persistencia.Repositorios;
 
 
