@@ -6,7 +6,7 @@ CREATE USER IF NOT EXISTS 'administrador'@'localhost'IDENTIFIED BY 'Admin_Envios
 
 
 -- Crear usuario desarrollo
-CREATE USER IF NOT EXISTS '5to_agbd'@'localhost'IDENTIFIED BY 'Desarrollo_Envios_2026';
+CREATE USER IF NOT EXISTS '5to_agbd'@'localhost'IDENTIFIED BY 'Trigg3rs!';
 
 
 -- 
