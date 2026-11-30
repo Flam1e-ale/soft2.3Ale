@@ -12,13 +12,13 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 // Conexiones MySQL
-var connectionStringInvitado =
-    builder.Configuration.GetConnectionString("Invitado");
+var connectionString5to_agbd =
+    builder.Configuration.GetConnectionString("5to_agbd");
 
 var connectionStringAdmin =
     builder.Configuration.GetConnectionString("Admin");
 
-if (string.IsNullOrWhiteSpace(connectionStringInvitado) ||
+if (string.IsNullOrWhiteSpace(connectionString5to_agbd) ||
     string.IsNullOrWhiteSpace(connectionStringAdmin))
 {
     throw new InvalidOperationException(
@@ -27,7 +27,7 @@ if (string.IsNullOrWhiteSpace(connectionStringInvitado) ||
 
 builder.Services.AddSingleton<IDbConnectionFactory>(
     new MySQLConnectionFactory(
-        connectionStringInvitado,
+        connectionString5to_agbd,
         connectionStringAdmin
     )
 );
