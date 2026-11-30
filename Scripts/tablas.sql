@@ -1,7 +1,7 @@
-DROP DATABASE IF EXISTS db_envios;
-CREATE DATABASE db_envios;
+DROP DATABASE IF EXISTS 5to_db_envios;
+CREATE DATABASE 5to_db_envios;
 
-USE db_envios;
+USE 5to_db_envios;
 
 
 

@@ -6,7 +6,7 @@ CREATE USER IF NOT EXISTS 'administrador'@'localhost'IDENTIFIED BY 'Admin_Envios
 
 
 -- Crear usuario desarrollo
-CREATE USER IF NOT EXISTS 'desarrollo'@'localhost'IDENTIFIED BY 'Desarrollo_Envios_2026';
+CREATE USER IF NOT EXISTS '5to_agbd'@'localhost'IDENTIFIED BY 'Desarrollo_Envios_2026';
 
 
 -- 
@@ -24,8 +24,8 @@ WITH GRANT OPTION;
 -- 
 
 GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE
-ON db_envios.*
-TO 'desarrollo'@'localhost';
+ON 5to_db_envios*
+TO '5to_agbd'@'localhost';
 
 
 -- 
